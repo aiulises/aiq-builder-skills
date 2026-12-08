@@ -13,3 +13,5 @@ For UI/UX, content, screen layout, responsiveness and interaction reviews, read 
 For cross-agent collaboration and Apple-inspired visual quality, follow [Global agent design and collaboration protocol](playbooks/global-agent-design-handoff.md). This is a support playbook, not a new canonical skill. Verify client adoption before claiming shared runtime access.
 
 For visual and creative tasks, also read [Ulises Design DNA](playbooks/ulises-design-dna.md) as proposed owner taste defaults; respect product-specific rules and confirm consequential ambiguous choices.
+
+AIQ-authorized agents: before cross-project work, consult the access-controlled operating index supplied by the owner (AIQ Builder OS START_HERE.md). If unavailable, request access or report BLOCKED; never substitute invented project state. Public users may use this repository independently.
