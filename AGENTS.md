@@ -9,3 +9,6 @@ Keep one authoritative source per fact. Separate AI inference from persisted tru
 Do not commit, push, deploy, publish, send customer messages, spend money or change external automation without explicit authority for that action. Report the exact proof and remaining gap.
 
 For UI/UX, content, screen layout, responsiveness and interaction reviews, read [`playbooks/aiq-premium-experience-standard.md`](playbooks/aiq-premium-experience-standard.md). It is a support playbook, not a new canonical skill. Inventory gaps first; follow the target product's design system and security gates.
+
+## Mandatory founder design gate — all builders
+Before any user-facing design or implementation, read `skills/premium-product-gate/SKILL.md` and `playbooks/aiq-premium-experience-standard.md`. This applies to every human or AI builder (Codex, Claude, Antigravity, Gemini, Grok and ChatGPT). Audit existing design tokens and rendered product first. Obtain visual direction approval before substantial new UI or redesign; passing engineering tests never constitutes design approval. Do not mark visual work complete without rendered evidence and explicit design sign-off. Existing security and release gates remain in force.

@@ -73,3 +73,8 @@ OVERALL: PASS
 ## LAST VALIDATED & REVALIDATION TRIGGER
 - **Last Validated:** 2026-09-23
 - **Revalidation Trigger:** Major W3C accessibility revision or updated mobile OS design guidelines.
+
+## Founder design quality gate — mandatory before BUILD and before release
+Apply this gate at design inception, not only after implementation. For substantial new UI or redesign, present high-fidelity visual proposals and obtain explicit owner/design-lead approval before implementation. At completion require separate visual acceptance based on actual rendered screens and interaction recordings. A green test suite cannot substitute for this approval. Missing approval or evidence is BLOCKED, not PASS. This is an AIQ approval rule, not a heuristic or external platform requirement.
+
+Use the existing premium experience playbook for visual craft, spatial motion, voice-first interactions and evidence requirements. Reuse product components, tokens and state; do not introduce parallel engines or dependencies without justification and approval. Preserve security, accessibility, data truth and device performance. Technical prototypes are evidence only, not approved visual deliverables.
