@@ -113,3 +113,5 @@ flowchart TD
 | Release | separately authorized deployment and live proof | no approval, failed smoke check; follow rollback rules |
 
 Handoff contains only product, packet ID, baseline/current SHA, requirement IDs, evidence references, result, blockers and next authorized step. Keep this compact to reduce token duplication. Do not automatically start agents, buy tooling, send private data or deploy merely because a diagram says so.
+
+Visual reference: [Founder workflow infographic](aiq-founder-workflow-harness.svg). Agent handoff: [structured JSON template](visual-requirement-handoff.template.json). The SVG is a human-readable diagram, not an app screenshot; the JSON is a template, not automation or verified execution. Keep actual task evidence in the product's existing ledger.
