@@ -23,7 +23,7 @@ purpose: Machine-readable taste engine, visual memory, and aesthetic critique sy
 ## PROCESS: THE 5-STAGE BRAND CRITIQUE LOOP
 1. **UNDERSTAND:** Ingest product purpose, audience, device form factor, and brand archetype.
 2. **APPLY:** Enforce the curated brand design tokens:
-   - `hairplan`: Nordic warm minimalism (deep slate `#0D1117`, surface `#161B22`, organic green accent `#38A169`, soft off-white text `#F0F6FC`).
+   - `hairplan`: use the product repository's current founder-approved botanical/ivory/forest/copper identity and semantic theme tokens. Do not use the obsolete slate/bright-green default palette; read the project skill and approved landing reference.
    - `lead_radar`: Automotive cockpit HUD (obsidian `#08090C`, cyan accent `#00E5FF`, high contrast, glanceable).
 3. **COMPARE:** Compare against the core principles:
    - `[AIQ RULE]` Automotive/industrial design discipline: Very little noise, strong hierarchy, tactile material feeling, controlled motion, large clean surfaces, coherent brand identity from phone to large screen.
@@ -41,7 +41,7 @@ brand_decision:
   copy_tone: understated expert colorist peer
   tokens:
     surface_border: "rgba(255, 255, 255, 0.08)"
-    accent: "#38A169"
+    accent: "<resolved product semantic token>"
 ```
 
 ## FAILURE CONDITIONS & HEURISTIC INVARIANTS
