@@ -82,3 +82,34 @@ For every attachment:
 - Compare against founder attachment and approved brand reference; explicitly list every screenshot item resolved, outstanding or blocked. Update the shared issue/coverage ledger, include evidence references and exact commit. No visual completion on mockups alone; no production deployment without authorization.
 
 Cross-agent handoff: share only an authorized evidence reference plus evidence ID, observed issue, desired outcome, changed paths and acceptance status. Do not transfer full chats or raw private attachments without permission. Receiving agent checks whether referenced image is accessible, and never assumes it has the original attachment. 
+
+## 9. Visual workflow harness
+The workflow is an evidence chain with an explicit gate, not a promise of autonomous execution. One owner per task. The shared issue and coverage ledger persist across tools.
+
+```mermaid
+flowchart TD
+ A["Founder: mål + screenshot"] --> B["Fortolk: krav og område"]
+ B --> C["Kortlæg: kode + baseline"]
+ C --> D["Ret: layout og funktion"]
+ D --> E["Finish: glas, grafik, motion"]
+ E --> F["Test: app + enheder"]
+ F --> G{"Opfyldt og visuelt godkendt?"}
+ G -->|Nej| H["Registrér gap og ret"]
+ H --> D
+ G -->|Ja| I["Godkendt kandidat"]
+ I --> J{"Særskilt release-GO?"}
+ J -->|Ja| K["Deploy + live kontrol"]
+ J -->|Nej| L["Bevar kandidat"]
+```
+
+| Stage | Required artifact | Stop condition |
+|---|---|---|
+| Input | requirement ID, screenshot reference, intended result | unclear material intent or unavailable essential evidence |
+| Setup | current SHA, owner, paths, baseline, child-control inventory | conflicting work or missing safe test path |
+| Build | scoped diff, reused design tokens, actual working UI | incomplete controls or functional regression |
+| Visual finish | same-scenario before/after, motion clip where relevant | layout, contrast, imagery or interaction mismatch |
+| Validation | build/tests, viewport/theme matrix, explicit unknowns | failed checks or missing evidence |
+| Acceptance | founder decision, remaining gap ledger | rejection/unknown; return to responsible slice |
+| Release | separately authorized deployment and live proof | no approval, failed smoke check; follow rollback rules |
+
+Handoff contains only product, packet ID, baseline/current SHA, requirement IDs, evidence references, result, blockers and next authorized step. Keep this compact to reduce token duplication. Do not automatically start agents, buy tooling, send private data or deploy merely because a diagram says so.
