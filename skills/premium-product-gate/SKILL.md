@@ -73,3 +73,6 @@ OVERALL: PASS
 ## LAST VALIDATED & REVALIDATION TRIGGER
 - **Last Validated:** 2026-09-23
 - **Revalidation Trigger:** Major W3C accessibility revision or updated mobile OS design guidelines.
+
+## Founder evidence gate
+Follow the [shared premium experience playbook](../../playbooks/aiq-premium-experience-standard.md), section 7. Before declaring a UI task complete, reconcile each accepted requirement with the actual diff, tested child controls/states, same-scenario before/after evidence and explicit visual approval. Documented/code-only/tested/visual-approved/deployed are different milestones. Missing or unknown evidence is not a pass. This gate applies across models and languages and does not authorize deployment.
