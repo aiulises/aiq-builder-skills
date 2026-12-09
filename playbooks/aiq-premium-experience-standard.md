@@ -49,3 +49,24 @@ Guided Smart Mix: client/service → formula → bowl → live/manual grams → 
 
 ## Governance
 This is a reusable **support playbook**, not a new canonical skill. It does not supersede the 15-skill freeze, project rules or security P0. Update after validated lessons with explicit authorization; do not turn competitor observations into automatic BUILD instructions.
+
+## 7. Founder intent → delivered experience (all frontend agents)
+Apply this workflow regardless of model, editor, language or accent. Informal Danish, dictated text, typos and nontechnical wording are valid requirements; never discard an ambiguous phrase merely because there is no exact component name. Interpret in the current product context, map to existing terminology, and state reasonable assumptions. Ask only when ambiguity materially changes the outcome or risk. Keep previously approved constraints unless explicitly superseded. Do not silently turn a requested change into a suggestion or a future plan.
+
+### A. Requirement intake and scope
+- Convert the latest request and relevant prior decisions into short atomic IDs: requirement, intended user outcome, affected area + child surfaces, existing implementation, acceptance evidence, priority. Distinguish corrective work from future features. If a named area is broad, inventory its routes, tabs, nested controls, states and device-specific layout rather than editing its landing screen only.
+- Keep a product-specific shared vocabulary/area map and one existing issue/ledger. Use current repo/branch and existing code ownership; preserve source, prior decisions and accepted exclusions. Do not copy full chat histories or sensitive data between tools.
+- Tag each requirement NOT STARTED / IN PROGRESS / VERIFIED / BLOCKED / NOT APPLICABLE (reason). Unknown is not verified. Preserve unresolved items even if the founder asks a shorter follow-up.
+
+### B. Execute one bounded slice
+- One owner, one scoped change, actual before evidence. Reuse brand tokens, components and assets. Start with observed defects; test each relevant action and child state. Use design tools only if their output resolves a concrete gap. Do not equate a mockup with app implementation or add a new visual engine merely to achieve an effect.
+- Evaluate actual rendered hierarchy, contrast, legibility, proportions, imagery/crops, icons, typography, material, loading, focus/interaction/motion, empty/error/disconnected states and responsive layouts. Test narrow container, not only viewport; use mobile/tablet/desktop and supported themes. Ensure data definitions and source freshness are truthful. Keep accessibility, safe actions and core workflows intact.
+- Capture real before/after from the same synthetic scenario and dimensions. Short interaction clip proves opening/closing, motion and state transitions when relevant. Record automatic checks and visual approval separately. Real device/voice/external integration proof is separate from emulation/simulation.
+
+### C. Reconcile before calling it done
+- Compare the actual changed files and commits with the requirement ledger. Each requirement needs a result and evidence pointer, or an explicit gap with blocker. Do not claim a feature exists because it was planned, a doc was committed, or a test passed for an older candidate.
+- Report distinct milestones: DOCUMENTED, CODED, BUILD/TEST VERIFIED, VISUALLY VERIFIED, FOUNDER APPROVED, DEPLOYED AND LIVE VERIFIED. A later milestone is not implied by an earlier one. Do not state "finished", "live" or "complete" unless the corresponding proof exists.
+- A green CI result does not approve aesthetic quality. Founder feedback on the actual app overrides aesthetic proposals; a rejection remains open until fixed and reviewed. No production deployment without separate authorization.
+- Final cross-area reconciliation: compare all accepted requirements and ledger rows with the actual candidate; list scope gaps, any known regressions and precise next slice. Do not end prematurely merely because the first page looks polished. Do not start new scope that would obscure outstanding acceptance.
+
+Minimal handoff: product + requirement/packet ID + current commit + intended outcome + changed paths + evidence + remaining status. Short founder prompts refer to the product's area map and ledger; no repeated long design prompts required. This is an extension of the existing playbook, not a new canonical skill.
