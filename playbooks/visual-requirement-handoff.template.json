@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "kind": "visual-requirement-handoff-template",
+  "status": "template_not_execution",
+  "fields": {
+    "requirement_id": "Stable ID",
+    "packet_id": "Existing product packet",
+    "founder_intent": "Plain language",
+    "screenshot_reference": "Authorized private reference or unavailable",
+    "observations": [
+      "Visible fact, distinguish root-cause hypothesis"
+    ],
+    "expected_result": "Observable criteria",
+    "code_paths": [
+      "Verified paths in current checkout"
+    ],
+    "baseline_sha": "Exact commit",
+    "candidate_sha": "Exact commit or null",
+    "design_roles": [
+      "Existing tokens/components"
+    ],
+    "checks": [
+      "Actual workflow, viewport/theme, before/after, motion if relevant"
+    ],
+    "evidence": {
+      "before": null,
+      "after": null,
+      "interaction_clip": null,
+      "tests": null
+    },
+    "status": "NOT STARTED",
+    "blockers": [],
+    "founder_approval": "pending",
+    "deployment": "not authorized"
+  },
+  "allowed_statuses": [
+    "NOT STARTED",
+    "IN PROGRESS",
+    "VERIFIED",
+    "BLOCKED",
+    "NOT APPLICABLE"
+  ],
+  "rules": [
+    "No invented screenshot or test evidence",
+    "Unknown is not PASS",
+    "Use existing code and requirements; no new scope",
+    "Separate visual acceptance and release authority"
+  ]
+}
