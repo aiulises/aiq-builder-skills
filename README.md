@@ -8,6 +8,10 @@ Example task: “Read AGENTS.md and the relevant AIQ Builder Skills. Audit this 
 
 `skills/` holds reusable decisions. `project-skills/` holds product context. `playbooks/` gives task sequences. Current product repositories remain authoritative for their implementation and deployment rules.
 
+## Global HairPlan strategy
+
+[`AIQ / HairPlan Living Intelligence — Global Vision & Timing Radar`](docs/AIQ_HAIRPLAN_LIVING_INTELLIGENCE_GLOBAL_VISION.md) records the founder-approved strategic direction: connect human desires, professional intelligence and documented local opportunities. Read it for product strategy across Lead Radar, HairPlan.PRO and HairPlan Me; it is not a canonical skill or authorization to build/deploy.
+
 ## Canonical V1 Skills
 
 AIQ has exactly **15 frozen canonical V1 skills**.
