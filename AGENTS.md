@@ -10,5 +10,8 @@ Do not commit, push, deploy, publish, send customer messages, spend money or cha
 
 For UI/UX, content, screen layout, responsiveness and interaction reviews, read [`playbooks/aiq-premium-experience-standard.md`](playbooks/aiq-premium-experience-standard.md). It is a support playbook, not a new canonical skill. Inventory gaps first; follow the target product's design system and security gates.
 
+## HairPlan ecosystem — human-first product DNA
+For strategy, research, design or implementation involving Lead Radar, HairPlan.PRO, HairPlan Me, HairPass or the shared intelligence layer, read [`docs/AIQ_HAIRPLAN_LIVING_INTELLIGENCE_GLOBAL_VISION.md`](docs/AIQ_HAIRPLAN_LIVING_INTELLIGENCE_GLOBAL_VISION.md), especially sections 7–8. Automate work around the relationship, not the relationship itself; use the founder’s experience and evidence from real users to validate the three ordered value gates. The vision is guidance, not a new canonical skill or authorization for feature work, external actions, merge or deploy.
+
 ## Mandatory founder design gate — all builders
 Before any user-facing design or implementation, read `skills/premium-product-gate/SKILL.md` and `playbooks/aiq-premium-experience-standard.md`. This applies to every human or AI builder (Codex, Claude, Antigravity, Gemini, Grok and ChatGPT). Audit existing design tokens and rendered product first. Obtain visual direction approval before substantial new UI or redesign; passing engineering tests never constitutes design approval. Do not mark visual work complete without rendered evidence and explicit design sign-off. Existing security and release gates remain in force.
