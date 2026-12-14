@@ -21,6 +21,9 @@ purpose: 10-point commercial pre-flight flight check, live transaction verificat
 - Transactional email credentials.
 - Rollback command definition.
 
+## Prerequisite — Five Evidence Records
+Before the flight check, verify the five mapped project records defined in [AIQ Truth-Driven Development](../aiq-truth-driven-development/SKILL.md): security, identity/access, data/privacy, threat map and launch evidence. Missing applicable critical evidence blocks release; do not mark placeholders or example metrics as observed results. Reuse existing product-specific tools and documented equivalent checks rather than require a vendor that the product does not use. Only perform payment, live email, external tests or other side-effecting checks with explicit authorization and safe test accounts; omit a non-applicable feature with rationale, and mark unapproved/unperformed applicable checks UNKNOWN or BLOCKED. A scoped staging success, green health endpoint or signed checklist is not proof of full security or compliance.
+
 ## PROCESS: THE 10-POINT LAUNCH FLIGHT CHECK
 1. **Domain, DNS & SSL:** Verify Cloudflare proxy active, SSL/TLS set to Full (Strict), and apex redirects properly.
 2. **Live Payment Verification:** `[SECURITY STANDARD]` Execute real $1.00 transaction in live mode; verify webhook unlock; refund immediately.
