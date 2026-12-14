@@ -15,3 +15,6 @@ For strategy, research, design or implementation involving Lead Radar, HairPlan.
 
 ## Mandatory founder design gate — all builders
 Before any user-facing design or implementation, read `skills/premium-product-gate/SKILL.md` and `playbooks/aiq-premium-experience-standard.md`. This applies to every human or AI builder (Codex, Claude, Antigravity, Gemini, Grok and ChatGPT). Audit existing design tokens and rendered product first. Obtain visual direction approval before substantial new UI or redesign; passing engineering tests never constitutes design approval. Do not mark visual work complete without rendered evidence and explicit design sign-off. Existing security and release gates remain in force.
+
+## Global Designer — reusable design support bundle
+For a relevant visual design, login, dashboard, motion or generative UI task, also read [skills/global-designer/SKILL.md](skills/global-designer/SKILL.md). It routes to the existing premium, frontend, brand, growth and product-specific gates and selected repository-local upstream documentation. Design Memory stays owned by the premium gate. Upstream candidates requiring review are not installed automatically; no new canonical V1 skill or external action permission is created.

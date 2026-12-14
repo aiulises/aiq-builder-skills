@@ -44,3 +44,6 @@ The remaining 2 canonical skills are owned by `MrAI-Private-Brain`:
 Canonical Golden Path for agents: [`playbooks/github-agent-workflow.md`](playbooks/github-agent-workflow.md).
 
 The Claude Code ↔ ChatGPT handoff is currently a documented workflow in `CLAUDE.md`; this repository does not yet contain a working chat bridge.
+
+## Global Designer reference bundle
+[Global Designer](skills/global-designer/SKILL.md) is an AIQ support skill routing to the existing design standard, shared memory, product coverage matrix and selected pinned upstream text references. It is not a new canonical skill. [Source and adoption inventory](skills/global-designer/UPSTREAM.md) distinguishes repository-resident reference copies from external packages requiring review. No runtime code, automatic installation, cost or deployment is implied.
