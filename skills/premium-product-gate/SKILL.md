@@ -102,3 +102,6 @@ Apply [MEMORY.md](MEMORY.md) D-010 when reviewing a proposed optical-glass surfa
 
 
 For practical glass control patterns, consult [MEMORY.md](MEMORY.md) D-011. Map candidate motion to an existing semantic control and verified event before styling it. Reuse native/accessible switch, select, slider, stepper, search, list, dock and dialog behavior; a glass or shader layer must not replace those semantics. Transfer, access, upload and confirmation effects communicate actual outcomes only. Prioritize three small control families over a global component-library rewrite.
+
+
+For state-transition microinteractions (confirmation, save/download, rating, verification, voice call), apply [MEMORY.md](MEMORY.md) D-012. Animate the actual state change using the existing semantic control and authoritative result, never simulate security, progress, a received call, feedback or successful persistence. Render confirmation/error/cancel and accessible non-motion states with the same truthful meaning. No biometric or OTP capability is implied by visual inspiration.
