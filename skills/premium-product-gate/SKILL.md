@@ -105,3 +105,6 @@ For practical glass control patterns, consult [MEMORY.md](MEMORY.md) D-011. Map 
 
 
 For state-transition microinteractions (confirmation, save/download, rating, verification, voice call), apply [MEMORY.md](MEMORY.md) D-012. Animate the actual state change using the existing semantic control and authoritative result, never simulate security, progress, a received call, feedback or successful persistence. Render confirmation/error/cancel and accessible non-motion states with the same truthful meaning. No biometric or OTP capability is implied by visual inspiration.
+
+
+For compact visual state morphs and optional Lottie assets, read [MEMORY.md](MEMORY.md) D-013. Prefer existing CSS/shared-layout React transitions for actual controls; reserve reviewed locally hosted animation assets for decorative feedback. Advance semantic state immediately on the authoritative event, not on an animation's completion. Do not add OTP/login capabilities from a demonstration.
