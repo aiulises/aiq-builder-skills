@@ -35,6 +35,12 @@ purpose: Source-validated verification of Apple App Store Review Guidelines, HIG
    - `[PLATFORM GUIDANCE]` Verify interactive hit regions meet minimum 44x44 points (points, not pixels).
    - `[AIQ RULE]` Viewport height configured to `100dvh` with `env(safe-area-inset-*)` padding for Dynamic Island and home bar.
 
+## Web-to-store minimum utility gate
+
+- [OFFICIAL REQUIREMENT] Guideline 4.2: demonstrate useful app-specific functionality and an experience beyond a repackaged website. Packaging with Capacitor does not itself satisfy review.
+- [AIQ RULE] Follow `pwa-mobile/MEMORY.md` for the reuse-first packaging assessment. Provide real device evidence of the core workflow, denied permissions, interrupted sessions, offline behavior and native integrations. Supply a working review account or approved demo route.
+- [AIQ RULE] The conservative no-external-digital-checkout baseline above is an internal release default, not a universal description of Apple policy. Classify physical services, digital entitlements, enterprise and region-specific arrangements under current 3.1.1/3.1.3 and relevant storefront terms. Any exception must be reviewed and documented before implementation. Never wrap a web Stripe flow as a billing workaround.
+
 ## STRUCTURED OUTPUT
 ```text
 STATUS: PASS | WARNING | BLOCK RELEASE | NEEDS HUMAN REVIEW
