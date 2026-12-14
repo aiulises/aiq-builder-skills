@@ -65,3 +65,6 @@ GROWTH FUNNEL AUDIT:
 ## LAST VALIDATED & REVALIDATION TRIGGER
 - **Last Validated:** 2026-09-23
 - **Revalidation Trigger:** Quarterly growth review.
+
+## Trust-first conversion & visual design memory
+For landing, onboarding, form, proof, public presentation and post-submit flow reviews, read [Premium Design Memory D-008](../premium-product-gate/MEMORY.md) and the [premium-product-gate](../premium-product-gate/SKILL.md). Use the five-part comparison (headline, form, credible proof, decision hierarchy, truthful post-submit outcome) as testable design hypotheses. Existing funnel metrics and milestones remain authoritative; do not invent conversion lift. Contextual offers, referrals and retention must remain transparent, voluntary and product-authorized: show applicable totals/terms before commitment, distinguish receipt from confirmed booking/response, preserve access to privacy, support, exit/cancellation, and never use false urgency, fake social proof, concealed prices, obstructive flows or preselected marketing consent. Significant changes and external actions remain approval-gated. Use existing product-owned coverage/telemetry rather than parallel tracking.
