@@ -29,6 +29,14 @@
 - **Rule:** For STRICT risk, ask what change would cause the test to fail. Consider property-based or mutation tests when they offer value and can run safely.
 - **Limit:** Mutation testing is optional and must never intentionally weaken production code or touch live data.
 
+### TDD-004 · Five records before building, evidence before shipping
+- **Status:** FOUNDER-PRIORITIZED PRACTICE RULE / DOCUMENTATION ONLY.
+- **Source:** Founder-supplied short video, 2026-12-14; visible slides described security rules, login rules, data rules, a threat map and launch checklist. No claim that the creator's checklist constitutes a security certification or that its exact implementation was independently verified.
+- **Validated reference basis:** [OWASP ASVS](https://owasp.org/projects/ASVS) provides web security verification requirements; [NIST SSDF](https://csrc.nist.gov/Pubs/sp/800/218/Final) provides secure development practices; [EU Commission data protection obligations](https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/obligations_en) describes privacy responsibilities, including by design/default. These inform the gate, not a blanket claim of compliance.
+- **General principle:** Build security, identity/authorization, privacy and threat modeling into the project before code, not after a polished screen. Every applicable control needs a named owner, repo evidence, tests and release status. Use the Five Evidence Records table in [SKILL.md](SKILL.md). Existing product docs count; do not create redundant docs or bypass stronger project rules. Critical missing evidence or a known exploitable high-risk gap blocks public release. Keep risk reviews proportional for small isolated changes.
+- **Application:** HairPlan.PRO, HairPlan Me, HairPass, Lead Radar, future Shopify apps and other AIQ client software. For wallet/public links, include token purpose, expiry/revocation, tenant isolation, replay and atomic state changes. For Kylie/agents, map permissioned tools, untrusted inputs, user confirmation, data minimization and action audit. For new research-model adoption, route through `research-engines/MEMORY.md` A-001 and the existing provider/security review.
+- **Evidence discipline:** Existing reported green builds and deployed systems are not retroactively certified by this update. Inspect actual product-local docs and tests, document missing coverage, and propose only the smallest authorized correction. Do not publish sensitive threat details or client data into public global memory. No runtime changes, installs, external security scans, paid tests or releases authorized by this learning.
+
 ## Candidate lesson template
 ```md
 ### TDD-XXX · Short lesson title
