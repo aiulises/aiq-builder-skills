@@ -98,3 +98,21 @@ READ ──► DIAGNOSE ──► PROPOSE ──► BACKUP ──► HUMAN APPRO
 - **Produce Evidence, Not Claims:** "Unit tests pass" is unacceptable. Show the exact test command and terminal output.
 - **Anti-Self-Tampering:** Agents must NEVER modify governance rules, deploy scripts, or security scans to make a task succeed.
 - **Scope Discipline:** Do not create new skills (No "Skill #16"). Do not touch unrelated products or repositories.
+
+
+## 5. Shared agent entry and risk-based harness
+
+One versioned source: repository AGENTS.md → this Golden Path → the relevant existing skills and [Global Engineering, Trust & Resilience playbook](GLOBAL_AI_INFRASTRUCTURE_PLAYBOOK.md) for AI, continuity or security. Target-repository rules remain binding; unresolved conflicts stop and ask the owner. Never copy private governance into a public repo.
+
+| Agent | Entry / required hookup |
+|---|---|
+| Codex | AGENTS.md in the attached checkout |
+| Claude Code | Existing CLAUDE.md directs to AGENTS.md; confirm loaded context |
+| Antigravity | Workspace rules or attached-repo AGENTS.md where supported; verify installed version and actual loading |
+| Cursor | Project rules or AGENTS.md where supported; configure a thin pointer to the same entry |
+| Grok | Provide the approved repo/ref and explicit read instruction in the task or supported connector; no assumed automatic memory or private access |
+| ChatGPT / other agents | Same explicit repository/ref and task instruction, no dependence on conversational memory |
+
+These are integration instructions, not proof the user's installations are configured. Official rule mechanics: [Codex](https://developers.openai.com/codex/guides/agents-md), [Claude Code](https://code.claude.com/docs/en/memory), [Antigravity](https://antigravity.google/docs/rules/), [Cursor](https://cursor.com/docs/context/rules). Recheck installed version and capabilities before configuration. No new tool or access grant authorized.
+
+At start, report target repo/ref, rules paths/revision actually read, risk class, owned files, budget, accepted tools and stop condition. Missing private authority or unavailable required rules: stop relevant action, do not claim compliance. At finish, attach diff, exact test evidence and residual risk. For a simple copy/visual change use focused checks; for new data flows, auth, provider, images, payment, marketing, security or recovery apply STRICT existing gates with independent review and negative tests; deterministic checks first, additional agents only where beneficial and authorized. No swarm is activated by this document. The reviewer must not be the sole author of the change. Track each verified reusable lesson through the existing Truth-Driven Development memory, with source, test, scope and review; no raw incident data in public files.
