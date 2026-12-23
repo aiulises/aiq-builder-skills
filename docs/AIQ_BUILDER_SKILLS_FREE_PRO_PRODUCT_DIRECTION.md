@@ -30,7 +30,7 @@ A visual-first way to learn how to plan, build, test and improve real software w
 6. **Reusable lessons**: improve the playbook after real, verified fixes.
 
 ## Product boundaries
-This public repo already hosts reusable engineering skills. It is not the private AIQ Builder OS runtime/governance repo. Do not copy private agent instructions, secrets, customer information, HairPlan-specific architecture, unreleased partner plans or proprietary examples here.
+This public repo already hosts reusable engineering skills. It is not the private AIQ Builder OS runtime/governance repo. Do not copy private agent instructions, secrets, customer information, product-specific architecture, unreleased partner plans or proprietary examples here.
 
 Do not claim the skills guarantee security, certification, production readiness, business outcomes or tool compatibility without testing.
 

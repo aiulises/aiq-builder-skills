@@ -14,7 +14,7 @@
 ### TDD-001 · Green tests may hide a permission mismatch
 - **Status:** REPORTED / NOT INDEPENDENTLY VERIFIED in this repository
 - **Observed pattern:** An authorization test matrix may pass while a route uses a read permission for a write operation.
-- **Example:** A reported HairPlan P0-B review identified three treatment-zone mutation routes using a customer-record view permission. A previous report had shown 16 endpoints and 80 authorization checks passing.
+- **Example:** A reported authorization review identified mutation routes using a customer-record view permission. A previous report had shown a large endpoint and authorization-check matrix passing.
 - **Generalizable safeguard:** Build an action-to-permission matrix; distinguish GET/read from POST/PUT/DELETE/write; test the lowest-privilege role against every mutation; challenge whether tests reflect intended policy rather than just current code.
 - **Verification needed:** Reproduce against the relevant code revision; confirm fix and regression tests before marking VERIFIED.
 - **Source:** User-provided P0-B review narrative, 2026-10-15; not independently inspected here.

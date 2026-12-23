@@ -9,7 +9,7 @@ purpose: SaaS unit economics monitoring, gross margin governance, and per-subscr
 
 ## WHEN TO USE
 - When modeling SaaS profitability, setting subscription pricing, or auditing infrastructure token expenditure.
-- When reviewing financial telemetry inside the Executive Dashboard at `insights.aiq-labs.com`.
+- When reviewing financial telemetry inside the product's executive or analytics dashboard.
 
 ## WHEN NOT TO USE
 - When resolving local CSS layout bugs or writing client components.

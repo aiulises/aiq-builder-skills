@@ -2,7 +2,7 @@
 Date: 2026-10-15 | Status: SUPPORT PLAYBOOK (not canonical Skill #16) | Applies to: AIQ apps when adopted by the product repository
 
 ## Philosophy
-Human before technology. Premium = fewer decisions, clear next action, credible data, beautiful restraint and reliable behavior. Learn from competitors' workflows without copying copyrighted assets, layouts, source code or brand identity. Audit what exists before redesign. Preserve each product's own tokens and brand system. HairPlan-specific reference: `HairPlanPro/docs/product/SMART_MIX_COMPETITOR_UX_BENCHMARK_2026-10-15.md` on its documentation branch.
+Human before technology. Premium = fewer decisions, clear next action, credible data, beautiful restraint and reliable behavior. Learn from competitors' workflows without copying copyrighted assets, layouts, source code or brand identity. Audit what exists before redesign. Preserve each product's own tokens and brand system. Read the target product repository's own design and competitor notes before changing product-specific screens.
 
 ## 1. UI — visual consistency
 - Design tokens for typography, colors, spacing, radii, shadows, focus, semantic states and motion; reuse existing components, never invent parallel systems.
@@ -24,7 +24,7 @@ Human before technology. Premium = fewer decisions, clear next action, credible 
 - Screen pattern: **What is this? → What is happening? → What can I do next?** Help text only where needed. Explain failures and recovery in human language.
 - Distinguish fact, estimate, AI suggestion and human-approved result. Measurements show units and source (live scale vs manual); timestamps and data provenance when relevant.
 - No generic AI hype, unsupported superlatives, invented performance claims or faux urgency. Localization must preserve professional meaning and numeric conventions.
-- Brand language is product-specific; HairPlan: 'More than a visit. A relationship.' / 'People · Hair · Intelligence.'
+- Brand language is product-specific; use the target product's own approved voice and slogans from its repository.
 
 ## 4. Layout and components
 - Use a predictable page structure: context/header → essential status → main task/action → relevant details → secondary navigation.
@@ -43,9 +43,6 @@ Use status **VERIFIED / PARTIAL / MISSING / UNKNOWN / LEGACY / DO NOT REBUILD**.
 - Visual checks at mobile, tablet and desktop sizes, accessibility and language review, no overflow or clipped labels.
 - Actual implementation evidence, not just screenshots/mockups; record before/after, defects, remaining limitations and owner approval.
 - Follow target repo `AGENTS.md`, architecture rules and canonical Golden Path. No autonomous deployment or production changes.
-
-## HairPlan addendum
-Guided Smart Mix: client/service → formula → bowl → live/manual grams → Mix More → reweigh → measured/estimated consumption → journal → inventory. Differentiate mixed, remaining, removed from bowl, applied and waste; do not present ingredient-level applied quantities as directly measured if allocated proportionally. Keep COLOR / RESALE / TESTER-SALONBRUG inventory separate. Read HairPlan's detailed competitor benchmark before changing these screens.
 
 ## Governance
 This is a reusable **support playbook**, not a new canonical skill. It does not supersede the 15-skill freeze, project rules or security P0. Update after validated lessons with explicit authorization; do not turn competitor observations into automatic BUILD instructions.

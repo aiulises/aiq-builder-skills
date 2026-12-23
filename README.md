@@ -2,11 +2,11 @@
 
 A portable set of product engineering skills for Codex and Claude Code. Ulises Garcia — AI Product & Systems Architect.
 
-Use `AGENTS.md` as the shared entry point, then choose a playbook, general skills, and a product-specific skill only if it matches the actual project. This repository stores guidance, not project source code or secrets.
+Use `AGENTS.md` as the shared entry point, then choose a playbook and the relevant general skills. This repository stores guidance, not project source code or secrets.
 
 Example task: “Read AGENTS.md and the relevant AIQ Builder Skills. Audit this repository first. Classify ALREADY EXISTS / PARTIAL / MISSING / LEGACY / DO NOT REBUILD. Propose the smallest implementation and its verification. Do not deploy without explicit approval.”
 
-`skills/` holds reusable decisions. `project-skills/` holds product context. `playbooks/` gives task sequences. Current product repositories remain authoritative for their implementation and deployment rules.
+`skills/` holds reusable decisions. `playbooks/` gives task sequences. Current product repositories remain authoritative for their implementation and deployment rules. Product-specific skills belong in the private product or skills repositories, not in this public repo.
 
 ## Canonical V1 Skills
 
@@ -27,7 +27,7 @@ AIQ has exactly **15 frozen canonical V1 skills**.
 - `aiq-growth-marketing`
 - `aiq-finance-unit-economics`
 
-The remaining 2 canonical skills are owned by `MrAI-Private-Brain`:
+The remaining 2 canonical skills are owned privately and are not published in this repository:
 - `aiq-universal-secret-scan`
 - `aiq-technology-radar`
 

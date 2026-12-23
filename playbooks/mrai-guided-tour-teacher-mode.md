@@ -230,7 +230,7 @@ Teacher Mode succeeds when Ulises can answer:
 
 ## 16. FIRST ACCEPTANCE TEST (Future)
 
-1. Open HairPlan.PRO DEV.
+1. Open the target application in its DEV environment.
 2. Ulises points to ONE visible UI element.
 3. Mr.AI identifies it from the running application.
 4. Mr.AI traces it to the correct repository file/component.

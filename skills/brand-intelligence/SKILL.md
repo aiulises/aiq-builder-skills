@@ -16,15 +16,13 @@ purpose: Machine-readable taste engine, visual memory, and aesthetic critique sy
 - For testing network API latency or database transaction consistency.
 
 ## REQUIRED INPUTS
-- Target brand identifier (`hairplan` | `lead_radar` | `aiq_labs`).
+- Target brand identifier from the product repository.
 - Proposed visual tokens, color choices, and layout mockup.
 - Regional context (`nordic_eu` | `us_na`).
 
 ## PROCESS: THE 5-STAGE BRAND CRITIQUE LOOP
 1. **UNDERSTAND:** Ingest product purpose, audience, device form factor, and brand archetype.
-2. **APPLY:** Enforce the curated brand design tokens:
-   - `hairplan`: Nordic warm minimalism (deep slate `#0D1117`, surface `#161B22`, organic green accent `#38A169`, soft off-white text `#F0F6FC`).
-   - `lead_radar`: Automotive cockpit HUD (obsidian `#08090C`, cyan accent `#00E5FF`, high contrast, glanceable).
+2. **APPLY:** Enforce the target product's own curated brand design tokens from its repository. Do not invent a parallel palette or copy another product's identity.
 3. **COMPARE:** Compare against the core principles:
    - `[AIQ RULE]` Automotive/industrial design discipline: Very little noise, strong hierarchy, tactile material feeling, controlled motion, large clean surfaces, coherent brand identity from phone to large screen.
 4. **CRITIQUE:** Actively search for and eliminate anti-patterns:
@@ -34,11 +32,11 @@ purpose: Machine-readable taste engine, visual memory, and aesthetic critique sy
 ## STRUCTURED OUTPUT
 ```yaml
 brand_decision:
-  brand: hairplan
+  brand: example_product
   feeling: calm, precise, tactile, human
   aesthetic_pass: true
   banned_patterns_detected: 0
-  copy_tone: understated expert colorist peer
+  copy_tone: understated expert peer
   tokens:
     surface_border: "rgba(255, 255, 255, 0.08)"
     accent: "#38A169"
