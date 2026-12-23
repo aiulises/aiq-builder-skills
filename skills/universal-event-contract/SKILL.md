@@ -2,13 +2,13 @@
 name: universal-event-contract
 version: 1.0.0
 owner: global-aiq
-purpose: Type-safe, PII-sanitized cross-product telemetry for PostHog and Sentry feeding insights.aiq-labs.com.
+purpose: Type-safe, PII-sanitized cross-product telemetry for PostHog and Sentry feeding the product analytics dashboard.
 ---
 
 # Universal Event Contract
 
 ## WHEN TO USE
-- When adding or modifying tracking, analytics, telemetry, or user event triggers in any AIQ application (`HairPlan.PRO`, `HairPlan Me`, `Lead Radar`).
+- When adding or modifying tracking, analytics, telemetry, or user event triggers in any AIQ application.
 - When sending business metrics (signups, activations, scans, checkout events) or system metrics (5xx errors, latencies, token consumption).
 
 ## WHEN NOT TO USE
@@ -18,7 +18,7 @@ purpose: Type-safe, PII-sanitized cross-product telemetry for PostHog and Sentry
 ## REQUIRED INPUTS
 - `event_name` (snake_case, e.g. `photo_analysis_completed`, `subscription_created`).
 - `category` (`product_analytics` vs `observability`).
-- `product` (`hairplan_pro` | `hairplan_me` | `lead_radar` | `private_brain`).
+- `product` (stable product identifier from the target application).
 - `environment` (`production` | `staging` | `development`).
 - `user_id_hash` (one-way cryptographic hash of user ID; never raw email).
 - `consent_analytics` (boolean flag).
@@ -45,7 +45,7 @@ purpose: Type-safe, PII-sanitized cross-product telemetry for PostHog and Sentry
   "event_name": "scan_completed",
   "event_version": 1,
   "category": "product_analytics",
-  "product": "hairplan_me",
+  "product": "example_app",
   "environment": "production",
   "timestamp": "2026-09-23T14:30:00.000Z",
   "origin": "client",
@@ -54,7 +54,7 @@ purpose: Type-safe, PII-sanitized cross-product telemetry for PostHog and Sentry
   "consent_analytics": true,
   "pii_classification": "none",
   "properties": {
-    "scan_type": "hair_level",
+    "scan_type": "document",
     "latency_ms": 320,
     "confidence_score": 0.94
   }

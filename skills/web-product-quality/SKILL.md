@@ -8,7 +8,7 @@ purpose: Cross-browser web app quality, responsive ergonomics, cookie hygiene, P
 # Web Product Quality
 
 ## WHEN TO USE
-- When developing, testing, or releasing web applications, browser-based SaaS platforms, or PWAs (`HairPlan.PRO`, `HairPlan Me`, `Lead Radar`).
+- When developing, testing, or releasing web applications, browser-based SaaS platforms, or PWAs.
 - When configuring cookies, client storage, dynamic viewports, or performance optimization.
 
 ## WHEN NOT TO USE

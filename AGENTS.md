@@ -1,6 +1,6 @@
 # AIQ Product Engineering System
 
-Read the relevant `skills/*/SKILL.md`, `project-skills/*/SKILL.md` and playbook for the requested task. The target product repository's current rules and the user's instructions take precedence.
+Read the relevant `skills/*/SKILL.md` and playbook for the requested task. The target product repository's current rules and the user's instructions take precedence.
 
 Audit before building. Identify canonical checkout, branch, status, diff, architecture, owner and data source. Classify existing pieces as ALREADY EXISTS / PARTIAL / MISSING / LEGACY / DO NOT REBUILD. Reuse and connect first.
 

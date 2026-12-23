@@ -12,7 +12,7 @@ Every asset, idea, or problem belongs in exactly one of these domains:
 | Domain | Scope |
 | --- | --- |
 | 🧠 **AI Factory** | Marcus/Grokbot, Claude, Codex, Skills, GitHub Agent Playbook, Eyes/Hands, Xcode, testing. |
-| 📦 **Products** | HairPlan.PRO, HairPlan Me, Lead Radar, Shopify, small client apps/landing pages. |
+| 📦 **Products** | First-party apps, Shopify stores, small client apps/landing pages. |
 | 🖥️ **Infrastructure** | GitHub, Hetzner, Cloudflare, DNS, domains, databases, backups, deploy, LKG. |
 | 📊 **Control Center** | PostHog, Sentry, runtime health, users, errors, deployments across all apps. |
 | 💰 **Finance** | Revenue, cashflow, Stripe/Shopify, API usage, AI-credits, subscriptions, hosting, invoices. |
@@ -73,7 +73,7 @@ The AIQ Factory operates exclusively through these established pipelines. Do not
 
 ## 5. Execution Order (The Protection Clause)
 
-1. **NU:** GitHub Playbook → Cold Test → Grok Eyes/Hands → Claude/Xcode → HairPlan human test.
+1. **NU:** GitHub Playbook → Cold Test → Grok Eyes/Hands → Claude/Xcode → first-party app human test.
 2. **NÆSTE:** All 3 apps through the same test factory → Control Center MVP → Capability/subscription registry.
 3. **DEREFTER:** Client-repo audit → landing-page/app Golden Path → Shopify.
 4. **SENERE:** Organic marketing automation → WhatsApp funnel → Paid Meta Ads.

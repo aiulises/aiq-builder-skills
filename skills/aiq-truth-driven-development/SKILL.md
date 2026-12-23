@@ -58,8 +58,8 @@ Never confuse a documentation commit with activation of an agent workflow.
 ## Visual Architect teaching
 Explain in short Danish-first steps, with real business metaphors AND real technical mapping: `index.html` = front door; `src/` = workshop; `components/` = reusable workstations; database = customer archive; authentication = identity; authorization = keys; tenant isolation = separate salons. Show file names, actual control, and how to verify it. Metaphors do not replace technical proof.
 
-## Case lesson — reported HairPlan P0-B
-An initial report said 16 endpoints passed 80 authorization checks. A subsequent read-only review reported three treatment-zone POST handlers gated by `view_client_records`, allowing an apprentice role with read permission to mutate treatment data. Expected policy: GET retains read access; zone start/check/end POST require an appropriate stylist-level write gate, with negative and positive tests. **This is a reported coverage gap, not independently reproduced by this public skill and not proof of intentional AI deception.** Do not label fixed until the change and tests are verified.
+## Case lesson — reported authorization coverage gap
+An initial report said a set of endpoints passed a large authorization matrix. A subsequent read-only review reported mutation handlers gated by a read-only record permission, allowing a low-privilege role to change protected data. Expected policy: GET retains read access; write operations require an appropriate write gate, with negative and positive tests. **This is a reported coverage gap, not independently reproduced by this public skill and not proof of intentional AI deception.** Do not label fixed until the change and tests are verified.
 
 ## Safe skill memory
 Read adjacent `MEMORY.md` for reviewed lessons and open hypotheses. MEMORY is a versioned project knowledge file, not a claim that the model's internal memory or all agents update automatically. Append only non-sensitive, generalized facts with status and provenance. Do not copy secrets, client data or private implementation details to this public repository.

@@ -40,8 +40,8 @@
 - Prove **Cold Developer Test** (GitHub alone, no chat).
 - Setup **Grok Bot** with Eyes + Hands (Browser/Mobile human test-path).
 - Setup **Claude Code** with Xcode/Mac test-path.
-- Test **HairPlan.PRO first** from start to end.
-- Scale Human Test protocol to **HairPlan Me** and **Lead Radar**.
+- Test the first first-party app from start to end.
+- Scale the Human Test protocol to the remaining first-party apps.
 
 **October Gate:** `AI Operator — BUILD VERIFIED ✅` 
 *(Requires commit SHA, test output, screenshots, runtime evidence, and ULISES GO).*
